@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HVAC Study</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="HVAC Study">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css?v=1">
+<script>try{var s=JSON.parse(localStorage.getItem('hvac_study_v1')||'{}');if(s.dark)document.documentElement.classList.add('dark');}catch(e){}</script>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="topin">
+    <div class="krow">
+      <div class="ktext" id="ktext">Knowledge: 0%</div>
+      <button class="gear" id="settingsBtn" type="button" aria-label="Settings" title="Settings">&#9881;</button>
+    </div>
+    <div class="bar" role="progressbar" aria-label="Knowledge progress" aria-valuemin="0" aria-valuemax="100" id="kbar"><div class="fill" id="kfill"></div></div>
+    <div class="ksub" id="ksub">0/10 steps &middot; 0/0 questions mastered</div>
+    <nav class="tabs" aria-label="Main">
+      <button class="tab" data-tab="toc" type="button">Table of Contents</button>
+      <button class="tab" data-tab="study" type="button">Study</button>
+      <button class="tab" data-tab="tests" type="button">Tests</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="main"></main>
+<script src="data.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
